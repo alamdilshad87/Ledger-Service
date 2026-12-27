@@ -8,6 +8,9 @@
 
 x-admin-key: &admin-key ${LEDGER_ADMIN_API_KEY:-lk_dev_admin_key_for_local_use_only_0000000000}
 
+# Pinned: the drill scripts and the pgdata volume depend on this name, whatever the folder is called.
+name: ledger-service
+
 services:
   postgres:
     image: postgres:16-alpine
